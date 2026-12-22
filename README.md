@@ -9,7 +9,7 @@ A collection of study notes, mathematical foundations, implementations, and rese
 
 ## Current Focus
 
-**[32주 통합 커리큘럼](./CURRICULUM.md) · Lattice-Based Cryptography & Homomorphic Encryption**
+**Lattice-Based Cryptography & Homomorphic Encryption**
 
 > 격자 기반 암호는 어떤 일을 할 수 있을까? 암호문으로 계산하려면 어떤 방식이 적합할까?
 
@@ -36,6 +36,6 @@ CKKS를 공부할 때는 [다항식 몫환](./01-Mathematics/#polynomial-quotien
 
 ## References
 
-CKKS 원 논문과 [주제별 읽기 자료](./CURRICULUM.md#reading-guide)를 함께 참고합니다.
+CKKS 원 논문을 참고합니다.
 
 - Jung Hee Cheon, Andrey Kim, Miran Kim, and Yongsoo Song. [Homomorphic Encryption for Arithmetic of Approximate Numbers](https://doi.org/10.1007/978-3-319-70694-8_15). ASIACRYPT 2017.

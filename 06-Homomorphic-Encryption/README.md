@@ -2,8 +2,6 @@
 
 [Study Roadmap](../README.md#study-roadmap)
 
-[32주 통합 과정](../CURRICULUM.md) 중 6주에는 부분 동형암호를, 14주부터는 여러 연산을 조합하는 방식을 공부한다.
-
 ## Before CKKS
 
 - [ ] **ElGamal and Paillier** — 평문에서 각각 곱셈과 덧셈이 어떻게 대응하는지 정리한다.
@@ -18,4 +16,4 @@
 
 ## Comparative Project
 
-- [ ] [벡터 거리의 제곱](../CURRICULUM.md#common-baseline)을 BFV, BGV, CKKS로 계산하고 결과를 비교한다.
+- [ ] 벡터 거리의 제곱을 BFV, BGV, CKKS로 계산하고 결과를 비교한다.

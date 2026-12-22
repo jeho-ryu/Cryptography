@@ -2,8 +2,6 @@
 
 [Study Roadmap](../README.md#study-roadmap) · [Mathematics](../01-Mathematics/)
 
-[32주 통합 과정](../CURRICULUM.md) 중 7–13주에 다룬다.
-
 ## Lattices and NTRU
 
 - [ ] 정수 선형결합으로 2차원 격자점을 그린다.

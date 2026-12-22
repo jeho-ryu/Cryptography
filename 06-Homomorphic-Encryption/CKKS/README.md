@@ -4,8 +4,6 @@
 
 ## Study Plan
 
-[32주 통합 과정](../../CURRICULUM.md)을 기준으로 공부합니다. 19–28주 실습은 [기존 CKKS 집중 과정](./CURRICULUM.md)의 7–16주 설명을 활용합니다.
-
 - [ ] **Encoding and Decoding** — 실수 벡터를 다항식으로 표현하고 다시 읽는 과정을 정리한다.
 - [ ] **Encryption and Decryption** — 인코딩과 암호화의 입력과 출력을 구분한다.
 - [ ] **Addition and Multiplication** — 두 연산 전후의 배율(Scale)을 기록한다.

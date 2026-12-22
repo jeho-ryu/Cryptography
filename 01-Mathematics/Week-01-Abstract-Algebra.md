@@ -1,6 +1,6 @@
 # Week 01 — Abstract Algebra Review
 
-[Mathematics](./README.md) · [Curriculum](../CURRICULUM.md)
+[Mathematics](./README.md)
 
 ## 1. Binary Operation
 
