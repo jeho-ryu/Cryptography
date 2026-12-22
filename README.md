@@ -19,7 +19,7 @@ NTRU와 LWE 계열의 수학적 표현을 살펴보고, 키 캡슐화와 전자�
 ## Study Roadmap
 
 각 주제의 링크를 열면 학습 계획을 볼 수 있습니다. 폴더 번호는 정렬 순서입니다.
-CKKS를 공부할 때는 [다항식 몫환](./01-Mathematics/#polynomial-quotient-rings)과 [Ring-LWE](./05-Lattice-Based-Cryptography/#ring-lwe)를 먼저 살펴봅니다.
+CKKS를 공부할 때는 [다항식 몫환](./01-Mathematics/Week-01-Abstract-Algebra.md#5-connection-to-polynomial-quotient-rings)과 [Ring-LWE](./05-Lattice-Based-Cryptography/#ring-lwe)를 먼저 살펴봅니다.
 
 | Topic | Questions |
 | --- | --- |
