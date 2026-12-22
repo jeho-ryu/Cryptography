@@ -86,14 +86,6 @@ $$
 
 두 번째 줄에서는 $X^5=-X$, 세 번째 줄에서는 계수를 법 7로 계산했다. 이 두 종류의 나머지 연산을 4주 차에 몫환의 정의로 설명한다.
 
-## 6. Self-check
-
-- [ ] $\mathbb Z$ 위의 $a*b=a+b+2$에 대해 군의 공리와 항등원, 역원을 구한다.
-- [ ] $4\mathbb Z$가 $(\mathbb Z,+)$의 부분군임을 증명한다.
-- [ ] $\mathbb Z_{11}^\times$에서 2의 위수와 생성원 여부를 구한다.
-- [ ] $M_2(\mathbb R)$이 가환환인지 두 행렬의 곱으로 판단한다.
-- [ ] 위의 다항식 곱셈에서 $X^4-1$을 사용할 때 결과를 다시 계산한다.
-
 ## Reference
 
 - [T. W. Judson, Abstract Algebra: Theory and Applications](https://judsonbooks.org/abstract-algebra-theory-and-applications/)
