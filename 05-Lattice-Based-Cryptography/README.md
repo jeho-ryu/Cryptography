@@ -5,7 +5,7 @@
 ## Lattices and NTRU
 
 - [ ] 정수 선형결합으로 2차원 격자점을 그린다.
-- [ ] 초기 NTRU에서 사용하는 순환 곱셈을 4주 차 다항식 계산과 연결한다.
+- [ ] 초기 NTRU에서 사용하는 순환 곱셈을 다항식 계산과 연결한다.
 
 ## Learning With Errors
 
@@ -15,7 +15,7 @@
 
 ## Ring-LWE
 
-- [ ] [다항식 몫환](../01-Mathematics/Week-01-Abstract-Algebra.md#5-connection-to-polynomial-quotient-rings)에서 배운 곱셈을 복습한다.
+- [ ] [다항식 몫환](../01-Mathematics/01-Abstract-Algebra.md#5-connection-to-polynomial-quotient-rings)에서 배운 곱셈을 복습한다.
 - [ ] LWE와 Ring-LWE에서 사용하는 원소의 형태와 연산을 나란히 정리한다.
 
 ## Module Lattices

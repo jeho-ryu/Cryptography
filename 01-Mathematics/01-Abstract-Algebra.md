@@ -1,4 +1,4 @@
-# Week 01 — Abstract Algebra Review
+# 01 — Abstract Algebra Review
 
 [Mathematics](./README.md)
 
@@ -84,7 +84,7 @@ $$
 \end{aligned}
 $$
 
-두 번째 줄에서는 $X^5=-X$, 세 번째 줄에서는 계수를 법 7로 계산했다. 이 두 종류의 나머지 연산을 4주 차에 몫환의 정의로 설명한다.
+두 번째 줄에서는 $X^5=-X$, 세 번째 줄에서는 계수를 법 7로 계산했다. 이 두 종류의 나머지 연산은 몫환의 정의와 연결된다.
 
 ## Reference
 

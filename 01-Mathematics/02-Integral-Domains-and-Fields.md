@@ -1,6 +1,6 @@
-# Week 02 — Integral Domains and Fields
+# 02 — Integral Domains and Fields
 
-[Mathematics](./README.md) · [Week 01 Review](./Week-01-Abstract-Algebra.md)
+[Mathematics](./README.md) · [01 — Abstract Algebra Review](./01-Abstract-Algebra.md)
 
 정역은 $1\ne0$인 곱셈 항등원을 갖고 영인자가 없는 가환환이다. 체는 $1\ne0$인 곱셈 항등원을 갖고 모든 0이 아닌 원소가 곱셈 역원을 갖는 가환환이다.
 
