@@ -60,7 +60,7 @@ $$
 | $x\equiv2\pmod5$, $x\equiv4\pmod7$ | $2(7)(3)+4(5)(3)=102$ | $x\equiv32\pmod{35}$ |
 | $x\equiv1\pmod3$, $x\equiv2\pmod4$, $x\equiv3\pmod5$ | $1(20)(2)+2(15)(3)+3(12)(3)=238$ | $x\equiv58\pmod{60}$ |
 
-법이 서로소가 아닌 두 합동식에서는 두 나머지가 법 $\gcd(m,n)$에서 일치해야 해가 존재한다. 해가 존재하면 해의 차이는 두 법의 공배수이므로 해는 법 $\operatorname{lcm}(m,n)$에서 유일하다. 예를 들어 $x\equiv2\pmod6$, $x\equiv5\pmod9$에서 $x=2+6k$를 대입하면 $6k\equiv3\pmod9$이다. $2k\equiv1\pmod3$이므로 $k\equiv2\pmod3$이고, 해는 $x\equiv14\pmod{18}$이다.
+법이 서로소가 아닌 두 합동식에서는 두 나머지가 법 $\gcd(m,n)$에서 일치해야 해가 존재한다. 해가 존재하면 해의 차이는 두 법의 공배수이므로 두 법의 최소공배수를 법으로 하는 해의 나머지류는 유일하다. 예를 들어 $x\equiv2\pmod6$, $x\equiv5\pmod9$에서 $x=2+6k$를 대입하면 $6k\equiv3\pmod9$이다. $2k\equiv1\pmod3$이므로 $k\equiv2\pmod3$이고, 해는 $x\equiv14\pmod{18}$이다.
 
 ## Residue Number System
 
