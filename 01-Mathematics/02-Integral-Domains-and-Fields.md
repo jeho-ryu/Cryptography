@@ -69,4 +69,4 @@ $$
 
 ## Next Topics
 
-동치관계, 동치류, 합동식, 확장 유클리드 알고리즘과 중국인의 나머지 정리를 이어서 공부한다.
+[Modular Arithmetic and the Chinese Remainder Theorem](./03-Modular-Arithmetic-and-CRT.md)에서 동치류 연산, 확장 유클리드 알고리즘, 유한 확장체와 CRT를 다룬다.
