@@ -15,7 +15,7 @@
 
 ## Ring-LWE
 
-- [ ] [다항식 몫환](../01-Mathematics/01-Abstract-Algebra.md#5-connection-to-polynomial-quotient-rings)에서 배운 곱셈을 복습한다.
+- [ ] [다항식 몫환](../01-Mathematics/04-Polynomial-Rings-and-Quotient-Rings.md#cyclic-and-negacyclic-multiplication)에서 배운 곱셈을 복습한다.
 - [ ] LWE와 Ring-LWE에서 사용하는 원소의 형태와 연산을 나란히 정리한다.
 
 ## Module Lattices
